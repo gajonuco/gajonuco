@@ -1,66 +1,65 @@
-<h2 align="left">About me</h2>
+# Olá, eu sou o Gabriel Núñez 👋
 
-###
+**Em transição para Desenvolvimento Backend | Java • Spring Boot • APIs REST**
 
-<p align="left">- ☕ Java Developer<br>- 🎓 Graduated in Technology in Analysis and System Development<br>- 💻 Technical Support at <a href="https://ixcsoft.com/" target="_blank" rel="noopener noreferrer">IXC Soft</a>
+Trabalho com automação e integração de APIs na [IXC Soft](https://ixcsoft.com/) e busco minha primeira oportunidade como desenvolvedor Backend Java. Sou formado em Análise e Desenvolvimento de Sistemas (Unoesc, 2021–2024) e moro em Chapecó (SC).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-nunez-contasti/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gajonuco@gmail.com)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/gajonuco)
+
+## 🚀 Projeto em destaque: PeçasBR
+
+E-commerce de moda feminina com API, loja e painel administrativo. Começou a partir de um projeto de curso da IsiFlix e venho evoluindo por iniciativa própria, buscando aproximá-lo de um cenário de produção.
+
+| Repositório | O que é |
+|---|---|
+| [pecasbr-api](https://github.com/gajonuco/pecasbr-api) [![CI](https://github.com/gajonuco/pecasbr-api/actions/workflows/ci.yml/badge.svg)](https://github.com/gajonuco/pecasbr-api/actions/workflows/ci.yml) | API REST em Java 21 e Spring Boot |
+| [pecasbr-loja](https://github.com/gajonuco/pecasbr-loja) | Loja virtual em Angular |
+| [pecasbr-admin](https://github.com/gajonuco/pecasbr-admin) | Painel administrativo em Angular |
+
+**Destaques do backend**
+- 🔐 Autenticação com JWT e controle de acesso por papéis (Spring Security)
+- 💳 Pagamentos via Asaas, com webhook validado por token
+- 🔔 Notificações em tempo real (WebSocket e Firebase) e aviso de pedidos no Telegram
+- 🤖 Agente de atendimento com IA (LangChain4j + Gemini), com limite de requisições e auditoria com mascaramento de dados
+- ✅ Testes com JUnit e Mockito e integração contínua com GitHub Actions
+- 📝 Decisões técnicas registradas em [ADRs](https://github.com/gajonuco/pecasbr-api/tree/main/docs/adr)
+
+Uso assistentes de IA no desenvolvimento, com o trabalho organizado em issues e pull requests.
+
+## 🛠️ Tecnologias
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Ferramentas e front-end**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+## 💼 Experiência que levo para o backend
+
+Como **Analista de Automação e Integração** (desde 2024):
+- Analiso documentações de APIs de ERPs e avalio a viabilidade de integrações
+- Desenvolvo automações com APIs REST e webhooks na plataforma Opa! Suíte
+- Investigo falhas de integração e dou suporte técnico a clientes
+
+## 📚 Estudando agora
+
+Java e Spring Boot, com os desafios do professor Nélio Alves na DevSuperior.
+
+## 📊 GitHub
+
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=gajonuco&show_icons=true&hide_rank=true&locale=pt-br&theme=great-gatsby" height="165" alt="Estatísticas do GitHub">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gajonuco&layout=compact&langs_count=5&locale=pt-br&theme=great-gatsby" height="165" alt="Linguagens mais usadas">
 </p>
-
-###
-
-<h2 align="left">Techs</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-</div>
-
-###
-
-<h2 align="left">Stats</h2>
-
-###
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gajonuco&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=great-gatsby&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gajonuco&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=great-gatsby&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gajonuco&radius=16&theme=elegant&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-
-###
-
-<h2 align="left">Social Media</h2>
-
-###
-
-<div align="left">
-  <a href="mailto:gajonuco@gmail.com?subject=Oportunidade%20como%20Desenvolvedor%20Java&body=Olá,%0D%0A%0D%0AEspero%20que%20esta%20mensagem%20o%20encontre%20bem.%20Sou%20um%20Tech%20Recruiter%20interessado%20em%20conversar%20sobre%20uma%20oportunidade%20como%20Desenvolvedor%20Java.%0D%0A%0D%0ASe%20puder,%20por%20favor,%20entre%20em%20contato%20ou%20compartilhe%20um%20momento%20disponível%20para%20uma%20conversa.%0D%0A%0D%0AAtenciosamente,%0D%0A[Seu%20Nome]" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="70" height="40" alt="gmail logo" />
-  </a>
-  <a href="https://www.linkedin.com/in/gabriel-nunez-contasti/" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="70" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://wa.me/5595991502939" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="70" height="40" alt="whatsapp logo" />
-  </a>
-  <a href="https://www.instagram.com/gajonuco" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="70" height="40" alt="instagram logo" />
-  </a>
-  <a href="https://t.me/+5595991502939" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="70" height="40" alt="telegram logo" />
-  </a>
-  <a href="https://www.hackerrank.com/gajonuco" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="70" height="40" alt="hackerrank logo" />
-  </a>
-</div>
-
-
-
