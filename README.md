@@ -1,34 +1,36 @@
-# Olá, eu sou o Gabriel Núñez 👋
+# Hi, I'm Gabriel Núñez 👋
 
-**Em transição para Desenvolvimento Backend | Java • Spring Boot • APIs REST**
+[Português](README.pt-BR.md) | **English**
 
-Trabalho com automação e integração de APIs na [IXC Soft](https://ixcsoft.com/) e busco minha primeira oportunidade como desenvolvedor Backend Java. Sou formado em Análise e Desenvolvimento de Sistemas (Unoesc, 2021–2024) e moro em Chapecó (SC).
+**Transitioning into Backend Development | Java • Spring Boot • REST APIs**
+
+I work with API automation and integration at [IXC Soft](https://ixcsoft.com/) and I'm looking for my first opportunity as a Java Backend Developer. I hold a Technology degree in Systems Analysis and Development (Unoesc, 2021–2024) and I'm based in Chapecó, Brazil. English level: B2.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-nunez-contasti/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gajonuco@gmail.com)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/gajonuco)
 
-## 🚀 Projeto em destaque: PeçasBR
+## 🚀 Featured project: PeçasBR
 
-E-commerce de moda feminina com API, loja e painel administrativo. Começou a partir de um projeto de curso da IsiFlix e venho evoluindo por iniciativa própria, buscando aproximá-lo de um cenário de produção.
+A women's fashion e-commerce with an API, a storefront and an admin panel. It started from an IsiFlix course project, and I have been expanding it on my own to bring it closer to a production scenario.
 
-| Repositório | O que é |
+| Repository | Description |
 |---|---|
-| [pecasbr-api](https://github.com/gajonuco/pecasbr-api) [![CI](https://github.com/gajonuco/pecasbr-api/actions/workflows/ci.yml/badge.svg)](https://github.com/gajonuco/pecasbr-api/actions/workflows/ci.yml) | API REST em Java 21 e Spring Boot |
-| [pecasbr-loja](https://github.com/gajonuco/pecasbr-loja) | Loja virtual em Angular |
-| [pecasbr-admin](https://github.com/gajonuco/pecasbr-admin) | Painel administrativo em Angular |
+| [pecasbr-api](https://github.com/gajonuco/pecasbr-api) [![CI](https://github.com/gajonuco/pecasbr-api/actions/workflows/ci.yml/badge.svg)](https://github.com/gajonuco/pecasbr-api/actions/workflows/ci.yml) | REST API built with Java 21 and Spring Boot |
+| [pecasbr-loja](https://github.com/gajonuco/pecasbr-loja) | Online store built with Angular |
+| [pecasbr-admin](https://github.com/gajonuco/pecasbr-admin) | Admin panel built with Angular |
 
-**Destaques do backend**
-- 🔐 Autenticação com JWT e controle de acesso por papéis (Spring Security)
-- 💳 Pagamentos via Asaas, com webhook validado por token
-- 🔔 Notificações em tempo real (WebSocket e Firebase) e aviso de pedidos no Telegram
-- 🤖 Agente de atendimento com IA (LangChain4j + Gemini), com limite de requisições e auditoria com mascaramento de dados
-- ✅ Testes com JUnit e Mockito e integração contínua com GitHub Actions
-- 📝 Decisões técnicas registradas em [ADRs](https://github.com/gajonuco/pecasbr-api/tree/main/docs/adr)
+**Backend highlights**
+- 🔐 JWT authentication and role-based access control (Spring Security)
+- 💳 Payments through Asaas, with a token-validated webhook
+- 🔔 Real-time notifications (WebSocket and Firebase) and order alerts on Telegram
+- 🤖 AI customer service agent (LangChain4j + Gemini), with rate limiting and an audit log with data masking
+- ✅ Tests with JUnit and Mockito, and continuous integration with GitHub Actions
+- 📝 Technical decisions recorded as [ADRs](https://github.com/gajonuco/pecasbr-api/tree/main/docs/adr)
 
-Uso assistentes de IA no desenvolvimento, com o trabalho organizado em issues e pull requests.
+I use AI assistants during development, with work organized in issues and pull requests.
 
-## 🛠️ Tecnologias
+## 🛠️ Tech stack
 
 **Backend**
 
@@ -38,7 +40,7 @@ Uso assistentes de IA no desenvolvimento, com o trabalho organizado em issues e 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Ferramentas e front-end**
+**Tools and front end**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -46,20 +48,20 @@ Uso assistentes de IA no desenvolvimento, com o trabalho organizado em issues e 
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-## 💼 Experiência que levo para o backend
+## 💼 Experience I bring to backend
 
-Como **Analista de Automação e Integração** (desde 2024):
-- Analiso documentações de APIs de ERPs e avalio a viabilidade de integrações
-- Desenvolvo automações com APIs REST e webhooks na plataforma Opa! Suíte
-- Investigo falhas de integração e dou suporte técnico a clientes
+As an **Automation and Integration Analyst** (since 2024):
+- I study ERP API documentation and assess integration feasibility
+- I build automations with REST APIs and webhooks on the Opa! Suíte platform
+- I troubleshoot integration failures and provide technical support to customers
 
-## 📚 Estudando agora
+## 📚 Currently studying
 
-Java e Spring Boot, com os desafios do professor Nélio Alves na DevSuperior.
+Java and Spring Boot, through professor Nélio Alves's challenges on DevSuperior.
 
 ## 📊 GitHub
 
 <p>
-  <img src="https://github-stats-extended.vercel.app/api?username=gajonuco&show_icons=true&hide_rank=true&locale=pt-br&theme=great-gatsby" height="165" alt="Estatísticas do GitHub">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gajonuco&layout=compact&langs_count=5&locale=pt-br&theme=great-gatsby" height="165" alt="Linguagens mais usadas">
+  <img src="https://github-stats-extended.vercel.app/api?username=gajonuco&show_icons=true&hide_rank=true&locale=en&theme=great-gatsby" height="165" alt="GitHub stats">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gajonuco&layout=compact&langs_count=5&locale=en&theme=great-gatsby" height="165" alt="Most used languages">
 </p>
