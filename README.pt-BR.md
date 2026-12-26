@@ -1,10 +1,10 @@
 # Olá, eu sou o Gabriel Núñez 👋
 
-**Português** | [English](README.md)
+**Português** | [English](README.md) | [Español](README.es.md)
 
 **Em transição para Desenvolvimento Backend | Java • Spring Boot • APIs REST**
 
-Trabalho com automação e integração de APIs na [IXC Soft](https://ixcsoft.com/) e busco minha primeira oportunidade como desenvolvedor Backend Java. Sou formado em Análise e Desenvolvimento de Sistemas (Unoesc, 2021–2024) e moro em Chapecó (SC). Inglês nível B2.
+Sou Analista de Soluções de IA e Integrações na [IXC Soft](https://ixcsoft.com/) e busco minha primeira oportunidade como desenvolvedor Backend Java. Sou formado em Análise e Desenvolvimento de Sistemas (Unoesc, 2021–2024) e moro em Chapecó (SC). Inglês nível B2.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-nunez-contasti/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gajonuco@gmail.com)
@@ -50,9 +50,10 @@ Uso assistentes de IA no desenvolvimento, com o trabalho organizado em issues e 
 
 ## 💼 Experiência que levo para o backend
 
-Como **Analista de Automação e Integração** (desde 2024):
-- Analiso documentações de APIs de ERPs e avalio a viabilidade de integrações
+Como **Analista de Soluções de IA e Integrações** (desde junho de 2026, antes Analista de Automações e Integrações):
+- Configuro agentes de IA para o atendimento de provedores de internet, com prompts e as regras de negócio de cada cliente
 - Desenvolvo automações com APIs REST e webhooks na plataforma Opa! Suíte
+- Analiso documentações de APIs de ERPs e avalio a viabilidade de integrações
 - Investigo falhas de integração e dou suporte técnico a clientes
 
 ## 📚 Estudando agora
