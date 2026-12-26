@@ -2,9 +2,9 @@
 
 [Português](README.pt-BR.md) | **English** | [Español](README.es.md)
 
-**Transitioning into Backend Development | Java • Spring Boot • REST APIs**
+**Java Backend • Spring Boot • APIs & Integrations**
 
-I'm an AI Solutions and Integrations Analyst at [IXC Soft](https://ixcsoft.com/) and I'm looking for my first opportunity as a Java Backend Developer. I hold a Technology degree in Systems Analysis and Development (Unoesc, 2021–2024) and I'm based in Chapecó, Brazil. English level: B2.
+I'm an AI Solutions and Integrations Analyst at [IXC Soft](https://ixcsoft.com/) working with APIs, webhooks, automations and AI agents. I'm looking for a Junior Java Backend Developer position. I hold a Technology degree in Systems Analysis and Development (Unoesc, 2021–2024) and I'm based in Chapecó, Brazil. English level: B2.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-nunez-contasti/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gajonuco@gmail.com)
@@ -56,7 +56,7 @@ As an **AI Solutions and Integrations Analyst** (since June 2026, previously Aut
 - I study ERP API documentation and assess integration feasibility
 - I troubleshoot integration failures and provide technical support to customers
 
-## 📚 Currently studying
+## 📚 Continuous learning
 
 Java and Spring Boot, through professor Nélio Alves's challenges on DevSuperior.
 
