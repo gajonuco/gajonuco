@@ -1,10 +1,10 @@
 # Hi, I'm Gabriel Núñez 👋
 
-[Português](README.pt-BR.md) | **English**
+[Português](README.pt-BR.md) | **English** | [Español](README.es.md)
 
 **Transitioning into Backend Development | Java • Spring Boot • REST APIs**
 
-I work with API automation and integration at [IXC Soft](https://ixcsoft.com/) and I'm looking for my first opportunity as a Java Backend Developer. I hold a Technology degree in Systems Analysis and Development (Unoesc, 2021–2024) and I'm based in Chapecó, Brazil. English level: B2.
+I'm an AI Solutions and Integrations Analyst at [IXC Soft](https://ixcsoft.com/) and I'm looking for my first opportunity as a Java Backend Developer. I hold a Technology degree in Systems Analysis and Development (Unoesc, 2021–2024) and I'm based in Chapecó, Brazil. English level: B2.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-nunez-contasti/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gajonuco@gmail.com)
@@ -50,9 +50,10 @@ I use AI assistants during development, with work organized in issues and pull r
 
 ## 💼 Experience I bring to backend
 
-As an **Automation and Integration Analyst** (since 2024):
-- I study ERP API documentation and assess integration feasibility
+As an **AI Solutions and Integrations Analyst** (since June 2026, previously Automation and Integrations Analyst):
+- I configure AI agents for internet service providers' customer service, using prompts and each client's business rules
 - I build automations with REST APIs and webhooks on the Opa! Suíte platform
+- I study ERP API documentation and assess integration feasibility
 - I troubleshoot integration failures and provide technical support to customers
 
 ## 📚 Currently studying
