@@ -2,9 +2,9 @@
 
 [Português](README.pt-BR.md) | [English](README.md) | **Español**
 
-**En transición al Desarrollo Backend | Java • Spring Boot • APIs REST**
+**Backend Java • Spring Boot • APIs e Integraciones**
 
-Soy Analista de Soluciones de IA e Integraciones en [IXC Soft](https://ixcsoft.com/) y busco mi primera oportunidad como desarrollador Backend Java. Soy graduado en Análisis y Desarrollo de Sistemas (Unoesc, 2021–2024) y vivo en Chapecó, Brasil. Inglés nivel B2.
+Soy Analista de Soluciones de IA e Integraciones en [IXC Soft](https://ixcsoft.com/) y trabajo con APIs, webhooks, automatizaciones y agentes de IA. Busco un puesto de desarrollador Backend Java Junior. Soy graduado en Análisis y Desarrollo de Sistemas (Unoesc, 2021–2024) y vivo en Chapecó, Brasil. Inglés nivel B2.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-nunez-contasti/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gajonuco@gmail.com)
@@ -56,7 +56,7 @@ Como **Analista de Soluciones de IA e Integraciones** (desde junio de 2026, ante
 - Analizo documentación de APIs de ERP y evalúo la viabilidad de integraciones
 - Investigo fallas de integración y brindo soporte técnico a clientes
 
-## 📚 Estudiando actualmente
+## 📚 Formación continua
 
 Java y Spring Boot, con los desafíos del profesor Nélio Alves en DevSuperior.
 
